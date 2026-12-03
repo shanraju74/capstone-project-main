@@ -1,0 +1,5 @@
+#Environment and secret files
+.env
+
+#Binary files
+data/care.db
