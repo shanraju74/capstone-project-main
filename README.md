@@ -1,11 +1,29 @@
 # capstone-project-main
+
+
 # Environment setup(Windows) - run the commands in this order - To install python 3.15.2 and other relevant libraries that is mentioned in the requirements.txt file.
+
+
 Download the python-manager-26.4.msix file from the official python.org using link: https://www.python.org/downloads/release/pymanager-264/
+
+
 Once the python-manager-26.4.msix file is download in your system, run the msix file with administrator privilege to install python 3.15.2
+
+
 Once successfully installed, open the command prompt and run the following command: python --version to verify the version of python installed.
+
+
 Create a virtual environment by running the following command: python -m venv myenv
+
+
 Activate the virtual environment "myenv" in windows by running the following command: myenv\Scripts\activate
+
+
 python -m pip install --upgrade pip
+
+
 pip install pandas==3.1.1 numpy==2.5.5 scipy==1.18.1 scikit-learn==1.9.1 imbalanced-learn==0.14.2 duckdb==2.0.1 matplotlib==3.11.2 seaborn==0.13.2 streamlit==1.67.0 requests==2.34.2 pytest==9.2.0
+
+
 python -c "import pandas, numpy, scipy, sklearn, imblearn, duckdb, matplotlib, seaborn, streamlit, requests, pytest; print('pandas:', pandas.__version__); print('numpy:', numpy.__version__); print('scipy:', scipy.__version__); print('scikit-learn:', sklearn.__version__); print('imbalanced-learn:', imblearn.__version__); print('duckdb:', duckdb.__version__); print('matplotlib:', matplotlib.__version__); print('seaborn:', seaborn.__version__); print('streamlit:', streamlit.__version__); print('requests:', requests.__version__); print('pytest:', pytest.__version__)"
 
