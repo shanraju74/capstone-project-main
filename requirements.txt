@@ -1,0 +1,14 @@
+Software and versions required for this Capstone Project listed below:
+
+1. Python 3.15.2
+2. Numpy 2.5.5
+3. Pandas 3.1.1
+4. SciPy 1.18.1
+5. scikit-learn 1.9.1
+6. imbalanced-learn 0.14.2
+7. DuckDB 2.0.1
+8. matplotlib 3.11.2
+9. seaborn 0.13.2
+10. Streamlit 1.67.0
+11. requests 2.34.2
+12. pytest 9.2.0
