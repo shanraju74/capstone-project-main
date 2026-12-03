@@ -34,5 +34,17 @@ Run the generate_data.py script from the root using the following command **pyth
 5. monthly_usage.csv
 6. plans.csv
 7. raw_subscribers.csv
-8. ticket_store.json
+
+Create a .gitignore file in the project root and add the following in the .gitignore file and commit.
+#Environment and secret files
+.env
+
+#Binary and cache files
+data/care.db
+__pycache__/
+
+Create pytest.ini configuration file with the following settings and upload the pytest.ini file in the project root and commit.
+[pytest]
+pythonpath = .
+9. ticket_store.json
 
