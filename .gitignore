@@ -1,5 +1,6 @@
 #Environment and secret files
 .env
 
-#Binary files
+#Binary and cache files
 data/care.db
+__pycache__/
