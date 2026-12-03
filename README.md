@@ -24,6 +24,15 @@ python -m pip install --upgrade pip
 
 pip install pandas==3.1.1 numpy==2.5.5 scipy==1.18.1 scikit-learn==1.9.1 imbalanced-learn==0.14.2 duckdb==2.0.1 matplotlib==3.11.2 seaborn==0.13.2 streamlit==1.67.0 requests==2.34.2 pytest==9.2.0
 
-
 python -c "import pandas, numpy, scipy, sklearn, imblearn, duckdb, matplotlib, seaborn, streamlit, requests, pytest; print('pandas:', pandas.__version__); print('numpy:', numpy.__version__); print('scipy:', scipy.__version__); print('scikit-learn:', sklearn.__version__); print('imbalanced-learn:', imblearn.__version__); print('duckdb:', duckdb.__version__); print('matplotlib:', matplotlib.__version__); print('seaborn:', seaborn.__version__); print('streamlit:', streamlit.__version__); print('requests:', requests.__version__); print('pytest:', pytest.__version__)"
+
+Run the generate_data.py script from the root using the following command **python generate_data.py** and the following data files are generated under data folder:
+1. agents.csv
+2. guard_tests.csv
+3. kb_articles.csv
+4. kb_questions.csv
+5. monthly_usage.csv
+6. plans.csv
+7. raw_subscribers.csv
+8. ticket_store.json
 
