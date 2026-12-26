@@ -59,19 +59,20 @@ The following python scripts(.py files) already provided by the team:
 3. mock_llm.py
 4. run_queries.py
 
-The following python scripts(.py files) written/developed for this project:
-1. build_db.py - To use schema.sql and build the care.db under data folder which is under root folder.
-2. part_a_ingest.py - Ingest data from raw_subscribers,plans,agents,ticket_store and monthly_usage into tables in care.db.
-3. part_a_clean.py - Implement Data cleansing pipeline.
-4. part_b_reconcile.py - Implement automated data reconciliation pipeline.
-5. schema.sql  - care.db Database schema definition(DDL for 5 tables creation along with constraints).
-6. part_c_stats.py - Implementing a statistical analytics pipeline.
-7. charts.py - Generating visual analytic plots.
-8. test_charts.py - Automated testing of charts.
-9. part_d_model.py - Implementing the churn modeling machine learning pipeline.
-10.part_e_extract.py -  Runs fault-tolerant LLM extraction using schema-validated prompts, bounded retries (n attempts), and graceful record skipping on failure.
-11.rag.py - Simulation of Retrieval Augmented Generation.
-12.pytest.ini - Configuration settings.
-13..gitignore
-14. data/csv and json files  - Input files for part_a_ingest.py, part_a_clean.py, part_b_reconcile.py, part_c_stats.py, part_d_model.py, part_e_extract.py, rag.py, charts.py files.
-15. output/csv and json files - Output files from part_a_ingest.py, part_a_clean.py, part_b_reconcile.py, part_c_stats.py, part_d_model.py, part_e_extract.py, rag.py, charts.py files.
+The following Python scripts (`.py` files) and project files were developed for this project:
+
+1. `build_db.py` - To use `schema.sql` and build the `care.db` under the `data` folder (which is under the root folder).
+2. `part_a_ingest.py` - Ingest data from `raw_subscribers`, `plans`, `agents`, `ticket_store`, and `monthly_usage` into tables in `care.db`.
+3. `part_a_clean.py` - Implement data cleansing pipeline.
+4. `part_b_reconcile.py` - Implement automated data reconciliation pipeline.
+5. `schema.sql` - `care.db` database schema definition (DDL for 5 tables creation along with constraints).
+6. `part_c_stats.py` - Implement a statistical analytics pipeline.
+7. `charts.py` - Generate visual analytic plots.
+8. `test_charts.py` - Automated testing of charts.
+9. `part_d_model.py` - Implement the churn modeling machine learning pipeline.
+10. `part_e_extract.py` - Runs fault-tolerant LLM extraction using schema-validated prompts, bounded retries (n attempts), and graceful record skipping on failure.
+11. `rag.py` - Simulation of Retrieval Augmented Generation.
+12. `pytest.ini` - Configuration settings.
+13. `.gitignore` - Git ignore rules.
+14. `data/` (CSV and JSON files) - Input files for `part_a_ingest.py`, `part_a_clean.py`, `part_b_reconcile.py`, `part_c_stats.py`, `part_d_model.py`, `part_e_extract.py`, `rag.py`, and `charts.py`.
+15. `output/` (CSV and JSON files) - Output files from `part_a_ingest.py`, `part_a_clean.py`, `part_b_reconcile.py`, `part_c_stats.py`, `part_d_model.py`, `part_e_extract.py`, `rag.py`, and `charts.py`.
