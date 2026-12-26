@@ -51,6 +51,8 @@ pythonpath = .
 
 
 Run the provided .py files to generate csv and json files that are the input files for the .py scripts written/developed for this project. Details below.
+
+
 The following python scripts(.py files) already provided by the team:
 1. generate_data.py
 2. mock_api.py
