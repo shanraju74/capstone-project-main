@@ -69,15 +69,9 @@ The following python scripts(.py files) written/developed for this project:
 7. charts.py - Generating visual analytic plots.
 8. test_charts.py - Automated testing of charts.
 9. part_d_model.py - Implementing the churn modeling machine learning pipeline.
-    
 10.part_e_extract.py -  Runs fault-tolerant LLM extraction using schema-validated prompts, bounded retries (n attempts), and graceful record skipping on failure.
-
 11.rag.py - Simulation of Retrieval Augmented Generation.
-
 12.pytest.ini - Configuration settings.
-
 13..gitignore
-
 14. data/csv and json files  - Input files for part_a_ingest.py, part_a_clean.py, part_b_reconcile.py, part_c_stats.py, part_d_model.py, part_e_extract.py, rag.py, charts.py files.
-    
 15. output/csv and json files - Output files from part_a_ingest.py, part_a_clean.py, part_b_reconcile.py, part_c_stats.py, part_d_model.py, part_e_extract.py, rag.py, charts.py files.
