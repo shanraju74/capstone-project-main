@@ -48,3 +48,28 @@ Create pytest.ini configuration file with the following settings and upload the 
 [pytest]
 pythonpath = .
 
+
+
+Run the provided .py files to generate csv and json files that are the input files for the .py scripts written/developed for this project. Details below.
+The following python scripts(.py files) already provided by the team:
+1. generate_data.py
+2. mock_api.py
+3. mock_llm.py
+4. run_queries.py
+
+The following python scripts(.py files) written/developed for this project:
+1. build_db.py - To use schema.sql and build the care.db under data folder which is under root folder.
+2. part_a_ingest.py - Ingest data from raw_subscribers,plans,agents,ticket_store and monthly_usage into tables in care.db.
+3. part_a_clean.py - Implement Data cleansing pipeline.
+4. part_b_reconcile.py - Implement automated data reconciliation pipeline.
+5. schema.sql  - care.db Database schema definition(DDL for 5 tables creation along with constraints).
+6. part_c_stats.py - Implementing a statistical analytics pipeline.
+7. charts.py - Generating visual analytic plots.
+8. test_charts.py - Automated testing of charts.
+9. part_d_model.py - Implementing the churn modeling machine learning pipeline.
+10.part_e_extract.py -  Runs fault-tolerant LLM extraction using schema-validated prompts, bounded retries (n attempts), and graceful record skipping on failure.
+11.rag.py - Simulation of Retrieval Augmented Generation.
+12.pytest.ini - Configuration settings.
+13..gitignore
+14. data/csv and json files  - Input files for part_a_ingest.py, part_a_clean.py, part_b_reconcile.py, part_c_stats.py, part_d_model.py, part_e_extract.py, rag.py, charts.py files.
+15. output/csv and json files - Output files from part_a_ingest.py, part_a_clean.py, part_b_reconcile.py, part_c_stats.py, part_d_model.py, part_e_extract.py, rag.py, charts.py files.
