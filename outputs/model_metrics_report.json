@@ -1,0 +1,8 @@
+{
+    "cross_validation_mean_auc": 0.8750817227734128,
+    "test_holdout_auc_roc": 0.8363857016769638,
+    "baseline_churn_cost_inr": 9900.0,
+    "optimized_churn_cost_inr": 6080.0,
+    "net_financial_saving_inr": 3820.0,
+    "optimal_decision_threshold": 0.1
+}

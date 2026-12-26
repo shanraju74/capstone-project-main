@@ -1,0 +1,2 @@
+"Total record counts before duplicates removal: {'subs_cnt': 2450, 'plans_cnt': 8, 'mon_usage_cnt': 14400, 'agents_cnt': 30, 'tkts_cnt': 3582}"
+"Total record counts after duplicates removal: {'subs_cnt': 2388, 'plans_cnt': 8, 'mon_usage_cnt': 14400, 'agents_cnt': 30, 'tkts_cnt': 3582}"

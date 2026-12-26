@@ -1,0 +1,8 @@
+{
+    "train_rows_count": "1910",
+    "test_rows_count": "478",
+    "train_churners_count": "151",
+    "test_churners_count": "33",
+    "lazy_accuracy": "0.8807531380753139",
+    "lazy_recall": "0.3181818181818182"
+}

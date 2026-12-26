@@ -1,0 +1,6 @@
+constraint_name,constraint_status,constraint_message
+UNIQUE CONSTRAINT (Duplicate subscriber_id),Failed,UNIQUE constraint failed: subscribers.subscriber_id
+FOREIGN KEY CONSTRAINT (subscribers.plan_id),Failed,FOREIGN KEY constraint failed - subscribers.plan_id
+FOREIGN KEY CONSTRAINT (tickets.subscriber_id),Failed,FOREIGN KEY constraint failed - tickets.subscriber_id
+UNIQUE CONSTRAINT(Duplicate Phone#),Failed,UNIQUE constraint failed: subscribers.phone
+NOT NULL CONSTRAINT(Inserting NULL into name column),Failed,NOT NULL constraint failed: subscribers.name

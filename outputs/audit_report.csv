@@ -1,0 +1,6 @@
+File_Name,Actual_Rows_Count,Duplicate_Rows_Count,Total Missing Values,Total Invalid Values
+raw_subscribers.csv,2450,62,155,11
+plans.csv,8,0,0,0
+monthly_usage.csv,14400,0,0,0
+agents.csv,30,0,0,0
+ticket_store.json,3582,0,76,0
