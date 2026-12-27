@@ -75,4 +75,6 @@ The following Python scripts (`.py` files) and project files were developed for 
 12. `pytest.ini` - Configuration settings.
 13. `.gitignore` - Git ignore rules.
 14. `data/` (CSV and JSON files) - Input files for `part_a_ingest.py`, `part_a_clean.py`, `part_b_reconcile.py`, `part_c_stats.py`, `part_d_model.py`, `part_e_extract.py`, `rag.py`, and `charts.py`.
-15. `output/` (CSV and JSON files) - Output files from `part_a_ingest.py`, `part_a_clean.py`, `part_b_reconcile.py`, `part_c_stats.py`, `part_d_model.py`, `part_e_extract.py`, `rag.py`, and `charts.py`.
+15. `output/` (CSV and JSON files) - Output files from `part_a_ingest.py`, `part_a_clean.py`, `part_b_reconcile.py`, `part_c_stats.py`, `part_d_model.py`, `part_e_extract.py`, `rag.py`, and `charts.py`. 
+16. app.py - Using streamlit, generate an UI for customer/user to query the chatbot(Airtel Care & Retension Desk Assistant) for getting answers pertaining to their query related to Airtel plans, billing and support. 
+17. test_app.py - Automated testing of app.py using pytest,unittest and streamlit.testing/AppTest automated testing frameworks. 
